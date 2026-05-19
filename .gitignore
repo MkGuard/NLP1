@@ -1,0 +1,16 @@
+# Generated model files (re-run notebook to reproduce)
+shakespeare_word2vec.model
+shakespeare_vectors.txt
+
+# Large raw data files
+shakespeare.txt
+mobyDk.txt
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+.env
